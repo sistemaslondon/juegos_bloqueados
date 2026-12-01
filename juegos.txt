@@ -2,8 +2,8 @@
 ! Description: Cleans internet from online games mainly focused on games that runs in web browsers.
 ! Homepage: github.comIREK-szefgames-blocklist
 ! Expires: 29 days
-! Syntax: AdBlock
-! Last updated: 20 Oct 2023 18:37 UTC 
+! Syntax: plaintext
+! Last updated: 01 Dic 2026 11:37 UTC 
 ! Number of entries: 8234
 !
 warsow.net
