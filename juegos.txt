@@ -1,6 +1,6 @@
 ! Title: From IREK-szef's spec997's main dns games blocklist
 ! Description: Cleans internet from online games mainly focused on games that runs in web browsers.
-! Homepage: https://github.com/IREK-szef/games-blocklist
+! Homepage: github.comIREK-szefgames-blocklist
 ! Expires: 29 days
 ! Syntax: AdBlock
 ! Last updated: 20 Oct 2023 18:37 UTC 
@@ -8191,3 +8191,44 @@ zyraffa.pl
 zzstudios.com
 minijuegos.mx
 agame.com
+poki.com
+crazygames.com
+juegos.games
+nite.games
+yandex.com
+onlinegames.io
+playhop.com
+friv.com
+www.juegos.com
+kizi.com
+lagged.com
+www.onlinegames.iotfree
+www.pogo.com
+1games.io
+www.freeonlinegames.com
+www.miniplay.com
+www.gamesgames.com
+www.pacogames.com
+www.y8.com
+www.jopi.com
+www.silvergames.comen
+www.snokido.com
+www.gamepix.com
+www.gamepix.com
+www.hahagames.com
+www.meegames.com
+www.addictinggames.com
+www.gameflare.com
+gamaverse.com
+www.yad.com
+wellgames.com
+kevin.games
+www.pogo.comfree-online-games
+en.gameslol.net
+www.games.co.id
+playgama.com
+itch.io
+www.gametop.comonlineindex.html
+www.bgames.com
+www.games.co.uk
+msn.comes-mxplay
